@@ -1,0 +1,9 @@
+Method,Metric,PercentageChange
+"Observed (Mon-Fri, open)",Sales,38.65740628366239
+"Observed (Mon-Fri, open)",Customers,19.741052651094936
+"Observed (Mon-Fri, open)",Sales per customer,15.259740088888773
+Matched store/month/weekday,Sales,35.02318392581143
+Matched store/month/weekday,Customers,18.43357258752029
+Matched store/month/weekday,Sales per customer,14.244730071075695
+"CatBoost scenario, with lags",Sales,25.909267934234336
+"CatBoost scenario, without lags",Sales,33.8298321678985
